@@ -1,0 +1,4 @@
+h3+p {background:#FFCC23; font-family:times; color:white;}
+p {font-style: italic}
+div.c1>p {background:#FFCC23; color:red;}
+*{text-transform:uppercase}

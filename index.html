@@ -1,0 +1,37 @@
+<html>
+<head>
+<title> Payment Form </title>
+<link rel="stylesheet" href="external.css" />
+<style>
+h3+p {background:#FFCC23; font-family:times; color:white;}
+p {font-style: italic}
+div.c1>p {background:#FFCC23; color:red;}
+</style>
+</head>
+<body bgcolor="lightgreen">
+<form method="post">
+<h3 style="background:#FFCC23; font-family:times; color:white;">Step1: Your Details</h3>
+<p background="red"> Name: <input type="text" placeholder="First and last name" pattern="[A-Z]{3}"
+autofocus required></p>
+<p>Email: <input type="email" placeholder="example@domain.com"></p>
+<p>Phone:<input type="tel" placeholder="Eg. +919876543210" pattern="(+91[0-9]{10})" required></p>
+<div class="c1">
+<h3> Step2: Delivery Address </h3>
+<p> Address: </p>
+<section><p>This is a Practice for CSS Selector</p></section>
+<p><textarea rows="5" cols="30"></textarea></p>
+<p>Post code: <input type="text" ></p>
+<p>Country:<input type="text" ></p>
+</div>
+<h3>Step3: Card Details</h3>
+<p> Card Type: </p>
+<p>
+<input type="radio" name="card" >VISA
+<input type="radio" name="card" >AmEx
+<input type="radio" name="card" >Mastercard</p>
+<p>Card number: <input type="text" ></p>
+<p>Security Code: <input type="number" ></p>
+<p>Name on card:<input type="text" placeholder="Exact name as on the card"></p>
+<p><input type="submit" value ="BUY IT!"></p>
+</form>
+</body>
