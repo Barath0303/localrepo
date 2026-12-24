@@ -1,0 +1,13 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 54130f2..dd4baee 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -33,5 +33,6 @@[m [mautofocus required></p>[m
+ <p>Security Code: <input type="number" ></p>[m
+ <p>Name on card:<input type="text" placeholder="Exact name as on the card"></p>[m
+ <p><input type="submit" value ="BUY IT!"></p>[m
+[32m+[m[32m<br> <h5>This is a sample for BRANCHING </h5> </br>[m
+ </form>[m
+[31m-</body>[m
+[32m+[m[32m</body>[m
+\ No newline at end of file[m
